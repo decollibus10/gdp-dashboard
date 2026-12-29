@@ -10,14 +10,14 @@ Comparing economies from a spreadsheet is hard. This dashboard turns GDP data in
 
 ## ✅ What it does
 
-- 📈 Charts GDP for selected countries from 1960 to 2022.
-- 🌐 Lets you pick which countries to compare.
-- 🗂️ Reads its data from a CSV file in `data/gdp_data.csv`.
-- 🐍 Built with Streamlit, a Python library for turning scripts into web apps, and pandas for data handling.
+- Charts GDP for selected countries from 1960 to 2022.
+- Lets you pick which countries to compare.
+- Reads its data from a CSV file in `data/gdp_data.csv`.
+- Built with Streamlit, a Python library for turning scripts into web apps, and pandas for data handling.
 
 This project started from Streamlit's GDP dashboard template.
 
-## 🚀 How to run it on your own machine
+## How to run it on your own machine
 
 1. Install the requirements
 
@@ -31,7 +31,7 @@ This project started from Streamlit's GDP dashboard template.
    $ streamlit run streamlit_app.py
    ```
 
-## 🔧 For developers
+## For developers
 
 - `streamlit_app.py`: the app.
 - `data/gdp_data.csv`: the GDP data.
@@ -41,4 +41,4 @@ Licensed under Apache 2.0 (see [LICENSE](LICENSE)).
 
 ---
 
-🏷️ **Keywords:** GDP, economics, data visualization, dashboard, Streamlit, Python, pandas, data analysis, charts
+**Keywords:** GDP, economics, data visualization, dashboard, Streamlit, Python, pandas, data analysis, charts
